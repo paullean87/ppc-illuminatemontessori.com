@@ -51,8 +51,25 @@
  #reviews .voices-list h3{font-size:23px}
 }
 @media(prefers-reduced-motion:reduce) and (min-width:1000px){#reviews .voices-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style><style>
+/* The moving row has four complete reviews plus space for the cards entering and leaving. */
+@media(min-width:1000px) and (prefers-reduced-motion:no-preference){
+ #reviews{width:min(100%,1520px)}
+ #reviews .window{mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+ #reviews .voices-list{--space:14px}
+ #reviews .voices-list article{flex:0 0 calc(20% - var(--space));padding:18px 16px 15px}
+ #reviews .voices-list h3{font-size:clamp(21px,1.8vw,25px)}
+ #reviews .disclosure{padding-inline:20px}
+}
+@media(min-width:1000px) and (max-width:1149px) and (prefers-reduced-motion:no-preference){
+ #reviews .voices-list{--space:10px}
+ #reviews .voices-list article{padding:15px 12px 14px}
+ #reviews .voices-list h3{font-size:20px}
+ #reviews .voices-list p{font-size:14px;line-height:1.45}
+ #reviews .voices-list small{font-size:12px}
+}
 </style></head>
-<body data-offer-preview data-campus="reston">
+<body data-campus="reston">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="phone" viewBox="0 0 24 24"><path d="M5.2 3h2.5c.6 0 1 .4 1.2 1l1 4.1c.1.6-.1 1-.5 1.4l-2 1.3a16 16 0 0 0 5.8 5.8l1.4-2a1.4 1.4 0 0 1 1.4-.5l4 1c.6.2 1 .7 1 1.3v2.5c0 1.3-1.1 2.3-2.4 2.2A17.8 17.8 0 0 1 3 5.4C2.9 4.1 3.9 3 5.2 3Z"></path></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.7"></circle></symbol>
@@ -66,7 +83,7 @@
 <symbol id="week" viewBox="0 0 56 56"><rect height="38" rx="6" width="44" x="6" y="10"></rect><path d="M16 5v11M40 5v11M6 22h44M15 30h2m10 0h2m10 0h2m-26 9h2m10 0h2"></path><path d="m35 39 3 3 6-7" stroke="#c99832" stroke-width="3"></path></symbol>
 <symbol id="globe" viewBox="0 0 56 56"><circle cx="28" cy="28" r="22"></circle><ellipse cx="28" cy="28" rx="10" ry="22"></ellipse><path d="M7 28h42M11 14c9 7 25 7 34 0M11 42c9-7 25-7 34 0"></path><path d="M45 49c-15-9-5-16 0-10 5-6 15 1 0 10Z" fill="#f7d87e" stroke="#c69731"></path></symbol>
 </svg>
-<aside class="offerbar" data-promo=""><a href="#offer"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M3 3h9l10 10-9 9L3 12Z"></path><circle cx="8" cy="8" r="1.5"></circle></svg><span data-deal="">Complete registration by January 31, 2027 and save $200 <small class="pending">Pending client approval</small></span> <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></aside><script>document.querySelector('.offerbar').hidden=!document.body.hasAttribute('data-offer-preview')||Date.now()>=Date.parse('2027-02-01T00:00:00-05:00');</script><header><div class="wrap header-inner">
+<header><div class="wrap header-inner">
 <img width="560" height="154" alt="Illuminate Montessori" class="logo" src="logo.webp"/>
 <div class="actions"><a aria-label="Call 703-404-9733" class="call" href="tel:703-404-9733"><svg aria-hidden="true" class="ic"><use href="#phone"></use></svg><span>703-404-9733</span></a><a aria-label="Schedule a Tour at Reston" class="cta top" data-tour="top" href="#booking">Schedule a Tour<svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div>
 </div></header>
@@ -122,7 +139,7 @@
 <div class="record" id="license"><div><b>Virginia child care license #<span id="license-number">1110255</span></b><p>Find inspection reports in Virginia’s Find Care directory under Illuminate Montessori at Reston in Herndon.</p></div></div>
 </div></section><section class="wrap pricing" id="tuition">
 <div class="kicker">For Reston families</div><h2>Tuition and schedules</h2>
-<div class="costs"><div class="bill"><h3>$1,855–$2,155 <span>per month</span></h3><p>This range covers all Reston programs. Your rate depends on your child’s program and schedule. Ask for the tuition sheet for the days and hours you need.</p><p>There’s a one-time <b>$200 registration fee</b> and a separate <b>$325 enrollment fee</b>.</p><p>Ask us to confirm any deposit and how it applies to your first payment.</p><div class="offer" hidden data-promo="" id="offer"><small class="pending">Pending client approval</small><h3>Save $200 on registration</h3><p data-terms="">Complete registration by January 31, 2027, and we’ll waive the $200 registration fee. The separate $325 enrollment fee still applies. A tour alone doesn’t qualify.</p><a aria-label="Schedule a Tour at Reston" class="cta offer-btn" data-tour="offer-btn" href="#booking">Schedule a Tour<svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div><div class="regular-cta"><a aria-label="Schedule a Tour at Reston" class="cta" data-tour="tuition" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div>
+<div class="costs"><div class="bill"><h3>$1,855–$2,155 <span>per month</span></h3><p>This range covers all Reston programs. Your rate depends on your child’s program and schedule. Ask for the tuition sheet for the days and hours you need.</p><p>There’s a one-time <b>$200 registration fee</b> and a separate <b>$325 enrollment fee</b>.</p><p>Ask us to confirm any deposit and how it applies to your first payment.</p><div class="regular-cta"><a aria-label="Schedule a Tour at Reston" class="cta" data-tour="tuition" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div>
 <div class="hours"><h3>Which hours fit your family?</h3><p>Choose three or five weekdays. Reston is open year-round, with some holiday closures and shorter days.</p><dl><div><dt>Half day</dt><dd>8 AM to 12:30 PM</dd></div><div><dt>School day</dt><dd>8 AM to 4:30 PM</dd></div><div><dt>Full day</dt><dd>7 AM to 6 PM</dd></div></dl><p>School-day pickup ends at 4:30 PM sharp. If you finish work at 5 PM, the full day gives you until 6 PM to pick up your child.</p><h3>What’s included?</h3><p>Morning and afternoon snacks are included. Optional lunch from SchoolHouse Grill costs about $4–$6 a day. Outside instructors offer dance, soccer, basketball and science lab for an additional fee.</p></div></div>
 <div class="answers"><div><h3>Can we start midyear?</h3><p>Yes, when a place opens in your child’s classroom. Tell us the month you’d like to start so we can check availability for your schedule.</p></div><div><h3>Is tuition assistance available?</h3><p>Ask the Reston team whether your family qualifies for tuition assistance or a sibling discount before you register.</p></div><div><h3>Is there a minimum stay?</h3><p>Initial enrollment is for at least three months. If you leave earlier, tuition is still due for the remainder of those three months.</p></div></div></section><section id="tour" class="visit"><div class="wrap visit-inner">
 <div class="tour-visual"><figure id="video" tabindex="-1"><div class="player"><video id="film" controls playsinline preload="none" src="reston-tour.mp4" aria-label="Reston photo tour, 24 seconds" aria-describedby="video-desc"></video><button type="button" class="start" id="start-film" aria-label="Play the Reston campus video"><img width="535" height="301" alt="" loading="lazy" fetchpriority="low" decoding="async" data-later="classroom-tables.webp"><svg aria-hidden="true" viewBox="0 0 60 60"><circle fill="#fffefa" cx="30" cy="30" r="29"/><path d="M24 17L44 30L24 43Z" fill="#146c64"/></svg></button></div><figcaption>Inside Reston · 24-second video<small id="video-desc">A photo tour of the classrooms, hands-on lessons and playground. Music only.</small></figcaption></figure><div class="host"><img width="170" height="163" alt="Nicole Maamari" class="" loading="lazy" fetchpriority="low" decoding="async" data-later="nicole.webp"/><div><h3>Nicole Maamari</h3><strong>Head of School, Reston</strong><p>Nicole first explored Montessori for her own children and later trained in infant and toddler education.</p></div></div></div>
@@ -194,7 +211,7 @@ const deferred=new IntersectionObserver(entries=>{
 },{rootMargin:'640px 0px'});
 const albumLazy=new IntersectionObserver(entries=>{
  for(const e of entries)if(e.isIntersecting){reveal(e.target);albumLazy.unobserve(e.target)}
-},{rootMargin:'200px 0px'});
+},{rootMargin:'120px 0px'});
 all('img[data-later]').forEach(im=>(im.closest('#photos')?albumLazy:deferred).observe(im));
 const zoom=$('.enlarge');
 all('.zoom').forEach(b=>b.onclick=()=>{
@@ -209,73 +226,65 @@ for (const el of reviews) {
  repeat.classList.add('repeat');
  track.append(repeat);
 }
-let phase=0;
-let stopped=false, dragging=false, hovered=false, pointer=null, pendingClick=false, offset=0, span=0, width=0, lastTime=0, raf=0, visible=false;
+let stopped=false, dragging=false, pointer=null, pendingClick=false, offset=0, span=0, width=0, lastTime=0, raf=0, visible=false;
+const wideReviews=matchMedia('(min-width:1000px)');
+let reviewGap=0;
 function renderReviews(){
  if(!span||motion.matches){track.style.transform='';return}
  offset=(offset%span+span)%span;
- track.style.transform='translate3d('+(offset-span)+'px,0,0)';
+ const center=wideReviews.matches ? -(width-reviewGap)*.5 : 0;
+ track.style.transform='translate3d('+(offset-span+center)+'px,0,0)';
 }
 function frame(now){
  raf=0;
  if(lastTime&&width>0){
-  // Let visitors read complete cards, then slide one place to the right.
-  const duration=width/(width<=400 ? .0216 : .0264);
-  const glide=Math.min(3000,duration*.32);
-  const progress=t=>Math.max(0,(t-(duration-glide))/glide);
-  const ease=t=>t*t*(3-2*t);
-  const old=progress(phase);
-  phase+=Math.min(60,now-lastTime);
-  const next=progress(Math.min(phase,duration));
-  if(next>old){offset+=(ease(next)-ease(old))*width;renderReviews()}
-  if(phase>=duration){phase=0;offset=Math.round(offset/width)*width;renderReviews()}
+  offset+=Math.min(100,now-lastTime)*(width<=400 ? .0216 : .0264);
+  renderReviews();
  }
- lastTime=now;raf=requestAnimationFrame(frame)
+ lastTime=now;
+ raf=requestAnimationFrame(frame);
 }
 function run(){
  cancelAnimationFrame(raf);raf=0;lastTime=0;
- if(visible&&!motion.matches&&!stopped&&!dragging&&!hovered&&!document.hidden&&!$('dialog[open]'))raf=requestAnimationFrame(frame)
+ if(visible&&!motion.matches&&!stopped&&!dragging&&!document.hidden&&!$('dialog[open]'))raf=requestAnimationFrame(frame)
 }
 function sizeReviews(){
  const old=width;
  width=reviews[1].getBoundingClientRect().left-reviews[0].getBoundingClientRect().left;
+ reviewGap=parseFloat(getComputedStyle(track).columnGap)||0;
  span=width*reviews.length;
- if(old&&old!==width){offset=Math.round(offset/old)*width;phase=0}
+ if(old&&old!==width)offset=offset*width/old;
  renderReviews();run()
 }
-new ResizeObserver(sizeReviews).observe(win);
+const reviewSizer=new ResizeObserver(sizeReviews);
+reviewSizer.observe(win);reviewSizer.observe(reviews[0]);
+wideReviews.addEventListener('change',sizeReviews);
 new IntersectionObserver(e=>{visible=e[0].isIntersecting;run()}).observe(win);
 motion.addEventListener('change',sizeReviews);
 document.addEventListener('visibilitychange',run);
 win.addEventListener('pointermove',e=>{
- if(e.pointerType==='mouse'&&!hovered){hovered=true;run()}
  if(pointer&&pointer.id===e.pointerId){
   const delta=e.clientX-pointer.x;
   if(Math.abs(delta)>5)pendingClick=false;
   if(!pendingClick){offset=pointer.base+delta;renderReviews()}
  }
 });
-win.addEventListener('pointerleave',()=>{hovered=false;run()});
+
 win.addEventListener('pointerdown',e=>{
  if(motion.matches||e.button!==0||pointer)return;
  dragging=true;pendingClick=true;pointer={id:e.pointerId,x:e.clientX,base:offset};win.setPointerCapture(e.pointerId);run()
 });
 function releaseReview(e){
  if(!pointer||e.pointerId!==pointer.id)return;
- if(e.type==='pointerup'&&pendingClick){stopped=!stopped;if(!stopped)hovered=false}
- if(!pendingClick&&width){
-  const distance=offset-pointer.base;
-  const steps=Math.abs(distance)>Math.min(45,width*.16)?Math.sign(distance)*Math.max(1,Math.round(Math.abs(distance)/width)):0;
-  offset=(Math.round(pointer.base/width)+steps)*width;phase=0;renderReviews()
- }
+ if(e.type==='pointerup'&&pendingClick)stopped=!stopped;
  pointer=null;dragging=false;run()
 }
-win.addEventListener('pointerup',releaseReview);win.addEventListener('pointercancel',releaseReview);
+win.addEventListener('pointerup',releaseReview);win.addEventListener('pointercancel',releaseReview);win.addEventListener('lostpointercapture',releaseReview);
 win.addEventListener('keydown',e=>{
  if(motion.matches)return;
- if(e.key==='Enter'||e.key===' '){e.preventDefault();stopped=!stopped;hovered=false;run()}
+ if(e.key==='Enter'||e.key===' '){e.preventDefault();stopped=!stopped;run()}
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
-  e.preventDefault();stopped=true;phase=0;run();offset=width*(Math.round(offset/width)+(e.key==='ArrowRight'?-1:1));renderReviews()
+  e.preventDefault();stopped=true;run();offset=width*(Math.round(offset/width)+(e.key==='ArrowRight'?-1:1));renderReviews()
  }
 });
 sizeReviews();
@@ -431,10 +440,6 @@ new ResizeObserver(sticky).observe(document.querySelector('main'));
 let scrolled=false;
 addEventListener('scroll',()=>{if(!scrolled){scrolled=true;requestAnimationFrame(()=>{sticky();scrolled=false})}},{passive:true});
 addEventListener('resize',sticky);sticky();
-const offerActive=document.body.hasAttribute('data-offer-preview') && Date.now()<Date.parse('2027-02-01T00:00:00-05:00');
-all('[data-promo]').forEach(a=>a.hidden=!offerActive);
-$('.regular-cta').hidden=offerActive;
-sticky();
 })();
 </script><script>
 (()=>{
