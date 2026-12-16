@@ -162,6 +162,18 @@
  .hero .score.savings{font-size:14px;padding:8px 10px}
  .hero .score.savings span{font-size:13px}
 }
+
+#contact .intro .contact-tour{display:inline-flex;align-items:center;min-height:46px;border:1.5px solid var(--sea);border-radius:32px;text-decoration:none;gap:13px;padding:10px 20px;margin:19px 0 6px}
+#contact .contact-tour:hover{color:white;background:var(--sea)}
+#contact .contact-tour .ic{width:17px;height:17px}
+#ask label .optional{color:#4e605b;font-size:14px;font-weight:400}
+#contact .intro .call-us{margin-top:8px}
+@media(max-width:760px){
+ #contact .intro{text-align:center}
+ #contact .intro .contact-tour{margin:15px 0 1px}
+ #contact .intro .call-us{margin-top:0}
+ #contact .intro p{text-wrap:balance}
+}
 </style></head>
 <body data-campus="reston">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -275,18 +287,21 @@
 </div><div class="map-wrap"><iframe title="Google Maps showing the Reston campus at 11579 Cedar Chase Road in Herndon" loading="lazy" class="campus-map" src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1s11579+Cedar+Chase+Rd,+Herndon,+VA+20170!6i15" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
 </div></section>
 <section id="contact" aria-labelledby="ask-title"><div class="wrap"><div class="intro"><div class="kicker">Contact us</div>
-<h2 id="ask-title">Have a question before you visit?</h2>
-<p>Ask the Reston team about openings, tuition or the schedule that fits your family. We’ll reply by email. You don’t need to book a tour.</p>
-<p>Prefer to talk? <a href="tel:571-349-2340">Call 571-349-2340</a></p></div>
+<h2 id="ask-title">How can we help?</h2>
+<p>Ask our Reston team about openings, tuition or schedules. We’ll reply by email or phone.</p>
+<p>Have a few questions? <strong>We recommend a tour.</strong> You can see a class in action and ask the Head of School what your child’s first day would look like.</p>
+<a class="contact-tour" href="#booking" data-tour="contact" aria-label="Schedule a tour at Reston">Schedule a tour<svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a>
+<p class="call-us">Prefer to talk? <a href="tel:571-349-2340">Call 571-349-2340</a></p></div>
 <form id="ask" name="reston-inquiry" method="post" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field">
 <input type="hidden" name="form-name" value="reston-inquiry"><input type="hidden" name="subject" value="Reston question from %{formData.name}"><label hidden>Leave blank<input name="bot-field" tabindex="-1" autocomplete="off"></label>
 <input type="hidden" name="gclid"><input type="hidden" name="gbraid"><input type="hidden" name="wbraid"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="lp_variant"><input type="hidden" name="lim"><input type="hidden" name="lpm"><input type="hidden" name="campaignid"><input type="hidden" name="adgroupid"><input type="hidden" name="device"><input type="hidden" name="matchtype"><input type="hidden" name="network"><input type="hidden" name="creative"><input type="hidden" name="keyword"><input type="hidden" name="loc_interest_ms"><input type="hidden" name="loc_physical_ms"><input type="hidden" name="loc_interest"><input type="hidden" name="loc_physical"><input type="hidden" name="location"><input type="hidden" name="location_source"><input type="hidden" name="location_shown"><input type="hidden" name="landing_page_slug"><input type="hidden" name="page_name"><input type="hidden" name="primary_service"><input type="hidden" name="campaign_type"><input type="hidden" name="form_name"><input type="hidden" name="lp"><input type="hidden" name="h1_shown"><input type="hidden" name="geo_city"><input type="hidden" name="geo_source">
 <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
 <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-<label>What would you like to know?<textarea name="message" rows="4" maxlength="1800" required></textarea></label>
-<p class="disclaimer">Please leave out personal details about your child.</p>
+<label>Phone number <span class="optional">(optional)</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32"></label>
+<label>What would you like us to know?<textarea name="message" rows="3" aria-describedby="ask-note" maxlength="1800" required></textarea></label>
+<p class="disclaimer" id="ask-note">Please leave out personal details about your child.</p>
 
-<button class="cta" type="submit">Send my question</button><p role="alert" id="ask-error" tabindex="-1"></p></form></div></section>
+<button class="cta" type="submit">Send my message</button><p role="alert" id="ask-error" tabindex="-1"></p></form></div></section>
 </main>
 <footer><div class="wrap"><img width="560" height="154" alt="Illuminate Montessori" class="logo" src="/pages/reston/logo.webp"/><div class="footextra"><a href="/privacy/" data-doc="privacy" aria-haspopup="dialog">Privacy</a><a href="/terms/" data-doc="terms" aria-haspopup="dialog">Terms</a></div><a aria-label="Call 571-349-2340" class="call" href="tel:571-349-2340"><svg aria-hidden="true" class="ic"><use href="#phone"></use></svg><span>571-349-2340</span></a></div></footer>
 <div class="mobile-dock" hidden=""><a aria-label="Call 571-349-2340" class="call" href="tel:571-349-2340"><svg aria-hidden="true" class="ic"><use href="#phone"></use></svg><span>571-349-2340</span></a><a aria-label="Schedule a Tour at Reston" class="cta dock" data-tour="dock" href="#booking">Schedule a Tour<svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div><dialog aria-label="Enlarged photograph" class="enlarge"><div class="dialog-title"><span></span><button aria-label="Close photograph" class="close"><svg aria-hidden="true" class="ic"><use href="#close"></use></svg></button></div><img alt=""/></dialog>
@@ -443,10 +458,11 @@ new ResizeObserver(()=>{
  }
  if(!started||!previousHeight)pickerHeight=calendar.offsetHeight;
 }).observe(box);
-function finish(kind,eventId,slot){
+function finish(kind,eventId,slot,hasPhone){
  if(leaving)return;
  leaving=true;
  const status={kind,campus:site,at:Date.now(),slot:slot||null};
+ if(kind==='question')status.hasPhone=!!hasPhone;
  try{sessionStorage.setItem('illuminate-result',JSON.stringify(status))}catch{}
  if(kind!=='demo')window.dataLayer.push({event:kind==='tour'?'reston_tour_confirmed':'reston_question_sent',campus:site,event_id:eventId});
  location.assign(kind==='tour'?'/thank-you-scheduled':'/thank-you');
@@ -534,7 +550,7 @@ geoReady.then(()=>{
 });
 const submit=form.querySelector('button[type=submit]');
 const preview=form.hasAttribute('data-preview');
-for(const field of form.querySelectorAll('[required]')){
+for(const field of form.querySelectorAll('[required],input[type="tel"]')){
  field.addEventListener('input',()=>field.setCustomValidity(''));
 }
 form.addEventListener('submit',async e=>{
@@ -542,9 +558,21 @@ form.addEventListener('submit',async e=>{
  if(submit.disabled||leaving)return;
  message.textContent='';
  if(form.elements.namedItem('bot-field').value){message.textContent='We couldn’t send your question. Please check autofill or call '+schoolNumber()+'.';message.focus();return}
- for(const field of form.querySelectorAll('[required]')){
+ for(const field of form.querySelectorAll('[required],input[type="tel"]')){
   field.value=field.value.trim();
-  if(!field.value)field.setCustomValidity('Please complete this field.');
+  let error='';
+  if(field.required&&!field.value)error='Please complete this field.';
+  else if(field.type==='email'&&!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(field.value)){
+   error='Enter your full email address, like name@example.com.';
+  }else if(field.type==='tel'&&field.value){
+   const number=field.value.replace(/[\s().-]/g,'').replace(/^\+?1/,'');
+   if(!/^[2-9]\d{2}[2-9]\d{6}$/.test(number)||/^(?:[2-9]11|\d{3}[2-9]11|\d{3}55501\d{2}$|(\d)\1{9}$)/.test(number)){
+    error='Enter a 10-digit phone number with area code, or leave this field blank.';
+   }else{
+    field.value=number.slice(0,3)+'-'+number.slice(3,6)+'-'+number.slice(6);
+   }
+  }
+  field.setCustomValidity(error);
   if(!field.reportValidity())return;
  }
  if(preview){form.reset();finish('demo');return}
@@ -556,13 +584,13 @@ form.addEventListener('submit',async e=>{
  try{
   const r=await fetch(form.action,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:payload.toString(),signal:typeof AbortSignal!=='undefined' && AbortSignal.timeout ? AbortSignal.timeout(20000) : undefined});
   if(!r.ok)throw new Error('Submission failed');
-  form.reset();finish('question',globalThis.crypto?.randomUUID?.()||String(Date.now()));
+  form.reset();finish('question',globalThis.crypto?.randomUUID?.()||String(Date.now()),null,!!payload.get('phone'));
  }catch{
   message.textContent='We couldn’t confirm your message. Please try again or call '+schoolNumber()+'.';
-  message.focus();submit.disabled=false;submit.textContent='Send my question';
+  message.focus();submit.disabled=false;submit.textContent='Send my message';
  }
 });
-window.addEventListener('pageshow',e=>{if(e.persisted){leaving=false;submit.disabled=false;submit.textContent=preview?'Send my question':'Send my question';if(started){started=false;startCalendar()}}});
+window.addEventListener('pageshow',e=>{if(e.persisted){leaving=false;submit.disabled=false;submit.textContent='Send my message';if(started){started=false;startCalendar()}}});
 
 all('.close').forEach(e=>e.onclick=()=>e.closest('dialog').close());
 all('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}));
