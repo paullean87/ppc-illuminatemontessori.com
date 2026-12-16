@@ -19,7 +19,7 @@ body.policy{display:block;text-align:left;background:#fffefa;font-size:16px}
 .policy #back{margin-top:18px}</style></head><body class="result">
  <script>if(window.self!==window.top&&new URLSearchParams(location.search).get('embedded')==='1')document.body.classList.add('embedded')</script>
  <main><div class="standalone"><img src="/pages/reston/logo.webp" width="560" height="154" alt="Illuminate Montessori"></div><small>Montclair campus</small><h1 id="title">Your Montclair tour is booked</h1><p id="copy">We look forward to meeting you. Allow about 45 minutes for your visit. You can park on site.</p><p id="time"></p><address><strong>Illuminate Montessori at Montclair</strong><br>3551 Waterway Drive, Montclair, VA 22025<br><a href="tel:7035461627">703-546-1627</a></address>
- <a id="back" href="/pages/montclair/">Back to the Montclair campus</a><script>
+ <a id="back" href="/montessori-preschool/montclair-va/">Back to the Montclair campus</a><script>
 let data;try{data=JSON.parse(sessionStorage.getItem('montclair-result'))}catch{}
 if(data?.kind==='tour'&&Date.now()-data.at<1800000&&data.slot&&Number.isFinite(Date.parse(data.slot))){
  document.getElementById('time').textContent=new Date(data.slot).toLocaleString('en-US',{dateStyle:'full',timeStyle:'short',timeZone:'America/New_York'})+' Eastern';

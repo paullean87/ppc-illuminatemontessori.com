@@ -1,12 +1,12 @@
 # Illuminate Montessori campus pages
 
-Netlify publishes the static `site` directory from this repository. Leave the build command blank. A request for `/` redirects to `/pages/reston/`.
+Netlify publishes the static `site` directory from this repository. Leave the build command blank. A request for `/` redirects to `/montessori-preschool/reston-va/`.
 
 | Destination | Path |
 | --- | --- |
-| Reston landing page | `/pages/reston/` |
-| Embedded tour calendar | `/pages/reston/#booking` |
-| General questions | `/pages/reston/#contact` |
+| Reston landing page | `/montessori-preschool/reston-va/` |
+| Embedded tour calendar | `/montessori-preschool/reston-va/#booking` |
+| General questions | `/montessori-preschool/reston-va/#contact` |
 | Contact confirmation | `/thank-you/contact/` |
 | Tour confirmation | `/thank-you/tour/` |
 | Privacy | `/privacy/` |
@@ -16,14 +16,25 @@ Netlify publishes the static `site` directory from this repository. Leave the bu
 
 | Landing page | Netlify form | Contact event | Confirmed tour event |
 | --- | --- | --- | --- |
-| `/pages/chantilly/` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
-| `/pages/montclair/` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
+| `/montessori-preschool/chantilly-va/` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
+| `/montessori-preschool/montclair-va/` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
 
-Add `#booking` or `#contact` to the landing URL for a specific section. Each of these two pages has its own `thank-you/contact/`, `thank-you/tour/`, `privacy/` and `terms/` paths under the campus URL. The existing Reston paths stay the same. Shared logo and font files are served from the existing Reston directory.
+Add `#booking` or `#contact` to the landing URL for a specific section. Chantilly and Montclair retain their existing confirmation and policy paths under `/pages/chantilly/` and `/pages/montclair/`. The original landing paths redirect permanently to the new ones. Keep the original asset directories. The existing Reston paths stay the same. The logo and fonts are shared from the existing Reston directory. The PPC site remains noindex.
 
 - Review the published details against the [Chantilly](https://illuminatemontessori.com/chantilly/) and [Montclair](https://illuminatemontessori.com/montclair/) campus pages when updating tuition, hours or programs.
-- Confirm the terms of the Montclair-only $200 offer with admissions before launching ads. The $50 registration fee is separate. Hide any Google aggregate below 4.2. The displayed values are snapshots, so check the listings again before launch.
-- Photos and video covers are stored locally. The video players stream original school media on demand. Three general Illuminate videos are shared. Chantilly also includes one classroom video and four older Google-hosted videos which appear only when the browser can load their metadata. Confirm paid-use permissions and playback before launch.
+- Confirm the Montclair registration fee waiver with admissions before publishing. The draft uses the $200 value from the campaign brief. The public FAQ still says $50. Do not advertise a general tuition discount.
+- Show aggregate scores only at 4.2 or above. Recheck the campus listings before launch. The excerpts are drawn from individual parent reviews.
+- The four MP4 files and covers are optimized copies from the school's [media library](https://illuminatemontessori.com/wp-json/wp/v2/media?media_type=video&per_page=100). Three are schoolwide. Only the fourth is attached to the Chantilly page. Confirm permission for paid traffic.
+
+| Local video | Original | Attachment |
+| --- | --- | --- |
+| `/media/animal-lesson.mp4` | [School original](https://illuminatemontessori.com/wp-content/uploads/2026/06/illuminate-2.mp4) | School homepage |
+| `/media/washing-hands.mp4` | [School original](https://illuminatemontessori.com/wp-content/uploads/2026/06/illuminate-5.mp4) | School homepage |
+| `/media/parent-story.mp4` | [School original](https://illuminatemontessori.com/wp-content/uploads/2026/06/illuminate-1.mp4) | School homepage |
+| `/media/chantilly-lessons.mp4` | [School original](https://illuminatemontessori.com/wp-content/uploads/2026/06/v15044gf0000d4566hfog65ne1gpc0bg-1.mp4) | Chantilly |
+
+The new Chantilly images come from the same campus media collection, [pouring water](https://illuminatemontessori.com/wp-content/uploads/2026/06/Image_20260619_225346_402.jpeg) and [working with cards](https://illuminatemontessori.com/wp-content/uploads/2026/06/Image_20260619_225346_376.jpeg).
+
 - Verify the two campus forms and route each form’s notifications to its own campus. Verify both booking calendars and success redirects before starting traffic.
 
 ## Before sending traffic

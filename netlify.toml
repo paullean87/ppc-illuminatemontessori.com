@@ -9,5 +9,23 @@
 
 [[redirects]]
   from = "/"
-  to = "/pages/reston/"
+  to = "/montessori-preschool/reston-va/"
   status = 302
+
+[[redirects]]
+  from = "/pages/reston/"
+  to = "/montessori-preschool/reston-va/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/chantilly/"
+  to = "/montessori-preschool/chantilly-va/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/montclair/"
+  to = "/montessori-preschool/montclair-va/"
+  status = 301
+  force = true
