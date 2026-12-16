@@ -2,7 +2,7 @@
  const campuses = {
   "reston": {
     "name": "Reston",
-    "lead": "Nicole Maamari",
+    "lead": "Kim Palacios",
     "path": "/",
     "address": "11579 Cedar Chase Rd, Herndon, VA 20170",
     "visit": "We look forward to meeting you. Allow about 45 minutes for your visit. You can park in the family lot."
