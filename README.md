@@ -1,25 +1,18 @@
 # Illuminate Montessori campus pages
 
-Netlify publishes the static `site` directory from this repository. Leave the build command blank. A request for `/` redirects to `/montessori-preschool/reston-va/`.
+Netlify publishes the static `site` directory with no build command. Reston is served directly at the root.
 
-| Destination | Path |
-| --- | --- |
-| Reston landing page | `/montessori-preschool/reston-va/` |
-| Embedded tour calendar | `/montessori-preschool/reston-va/#booking` |
-| General questions | `/montessori-preschool/reston-va/#contact` |
-| Contact confirmation | `/thank-you/contact/` |
-| Tour confirmation | `/thank-you/tour/` |
-| Privacy | `/privacy/` |
-| Terms | `/terms/` |
+| Campus | Landing page | Netlify form | Contact event | Confirmed tour event |
+| --- | --- | --- | --- | --- |
+| Reston | `/` | `reston-inquiry` | `reston_question_sent` | `reston_tour_confirmed` |
+| Chantilly | `/preschool-chantilly-va` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
+| Montclair | `/preschool-montclair-va` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
 
-## Chantilly and Montclair
+Append `#booking` or `#contact` to reach a section. The original landing and confirmation URLs redirect permanently. Keep the existing directories for assets, privacy and terms. PPC pages remain noindex.
 
-| Landing page | Netlify form | Contact event | Confirmed tour event |
-| --- | --- | --- | --- |
-| `/montessori-preschool/chantilly-va/` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
-| `/montessori-preschool/montclair-va/` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
+Contact forms use `/thank-you` and confirmed tours use `/thank-you-scheduled`. The matching confirmation can show campus details and the tour time for 30 minutes in the same tab. No names or contact information are saved for this. Use the success events above for conversion measurement. For page path reporting, match each path exactly because both begin with `/thank-you`.
 
-Add `#booking` or `#contact` to the landing URL for a specific section. Chantilly and Montclair retain their existing confirmation and policy paths under `/pages/chantilly/` and `/pages/montclair/`. The original landing paths redirect permanently to the new ones. Keep the original asset directories. The existing Reston paths stay the same. The logo and fonts are shared from the existing Reston directory. The PPC site remains noindex.
+Review stars describe individual ratings. A gold quotation mark indicates an excerpt without a confirmed rating. Retain the distinction when updating cards.
 
 - Review the published details against the [Chantilly](https://illuminatemontessori.com/chantilly/) and [Montclair](https://illuminatemontessori.com/montclair/) campus pages when updating tuition, hours or programs.
 - Confirm the Montclair registration fee waiver with admissions before publishing. The draft uses the $200 value from the campaign brief. The public FAQ still says $50. Do not advertise a general tuition discount.
@@ -35,7 +28,7 @@ Add `#booking` or `#contact` to the landing URL for a specific section. Chantill
 
 The new Chantilly images come from the same campus media collection, [pouring water](https://illuminatemontessori.com/wp-content/uploads/2026/06/Image_20260619_225346_402.jpeg) and [working with cards](https://illuminatemontessori.com/wp-content/uploads/2026/06/Image_20260619_225346_376.jpeg).
 
-- Verify the two campus forms and route each form’s notifications to its own campus. Verify both booking calendars and success redirects before starting traffic.
+- Verify all three campus forms and route each form’s notifications to its own campus. Verify all three booking calendars and success redirects before starting traffic.
 
 ## Before sending traffic
 
