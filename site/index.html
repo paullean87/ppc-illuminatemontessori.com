@@ -174,6 +174,36 @@
  #contact .intro .call-us{margin-top:0}
  #contact .intro p{text-wrap:balance}
 }
+</style><style>
+/* Reston tour and Head of School */
+@media(min-width:761px){
+ #tour .visit-inner{grid-template-rows:auto auto;row-gap:20px}
+ #tour .visit-copy{grid-column:2;grid-row:1/3}
+ #tour .tour-visual{align-self:end}
+ #tour #video{margin:0}
+ #tour .after{grid-column:1;grid-row:2;align-self:start;display:block;padding-top:18px}
+ #tour .after p{margin-top:8px}
+}
+.reston-head{background:#ecf5f0;border-block:1px solid #d5e8de}
+.head-inner{display:grid;grid-template-columns:31% minmax(0,1fr);column-gap:6%;max-width:1120px;align-content:center;padding-block:clamp(42px,5vw,72px)}
+.head-inner img{grid-row:1/3;align-self:center;width:100%;height:auto;border-radius:22px;box-shadow:0 12px 28px #13473e12}
+.head-heading .kicker{margin:0 0 12px}
+.head-heading h2{margin:0 0 16px;text-align:left}
+.head-bio p{font-size:16px;line-height:1.6;margin:0;text-align:left;text-wrap:pretty}
+.head-bio p+p{margin-top:14px}
+@media(max-width:980px){
+ .head-inner{column-gap:5%}
+ .head-inner img{align-self:start}
+ .head-bio p{font-size:15px}
+}
+@media(max-width:760px){
+ .head-inner{grid-template-columns:clamp(76px,23vw,110px) minmax(0,1fr);column-gap:18px;row-gap:20px;padding-block:34px;align-items:center}
+ .head-inner img{grid-row:1;aspect-ratio:4/5;object-fit:cover;object-position:50% 24%;border-radius:14px}
+ .head-heading .kicker{margin:0 0 7px;font-size:11px;letter-spacing:.08em;text-align:left;justify-content:flex-start}
+ .head-heading .kicker:before{display:none}
+ .head-heading h2{font-size:clamp(30px,8.5vw,39px);margin:0}
+ .head-bio{grid-column:1/-1}
+}
 </style></head>
 <body data-campus="reston">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -259,17 +289,32 @@
 <div class="costs"><div class="bill"><h3>$1,855–$2,155 <span>per month</span></h3><p>This range covers all Reston programs. Your rate depends on your child’s program and schedule. Ask for the tuition sheet for the days and hours you need.</p><p>There’s a one-time <b>$200 registration fee</b> and a separate <b>$325 enrollment fee</b>.</p><p>Ask us to confirm any deposit and how it applies to your first payment.</p><div class="regular-cta"><a aria-label="Schedule a Tour at Reston" class="cta" data-tour="tuition" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div>
 <div class="hours"><h3>Which hours fit your family?</h3><p>Choose three or five weekdays. Reston is open year-round, with some holiday closures and shorter days.</p><dl><div><dt>Half day</dt><dd>8 AM to 12:30 PM</dd></div><div><dt>School day</dt><dd>8 AM to 4:30 PM</dd></div><div><dt>Full day</dt><dd>7 AM to 6 PM</dd></div></dl><p>School-day pickup ends at 4:30 PM sharp. If you finish work at 5 PM, the full day gives you until 6 PM to pick up your child.</p><h3>What’s included?</h3><p>Morning and afternoon snacks are included. Optional lunch from SchoolHouse Grill costs about $4–$6 a day. Outside instructors offer dance, soccer, basketball and science lab for an additional fee.</p></div></div>
 <div class="answers"><div><h3>Can we start midyear?</h3><p>Yes, when a place opens in your child’s classroom. Tell us the month you’d like to start so we can check availability for your schedule.</p></div><div><h3>Is tuition assistance available?</h3><p>Ask the Reston team whether your family qualifies for tuition assistance or a sibling discount before you register.</p></div><div><h3>Is there a minimum stay?</h3><p>Initial enrollment is for at least three months. If you leave earlier, tuition is still due for the remainder of those three months.</p></div></div></section><section id="tour" class="visit"><div class="wrap visit-inner">
-<div class="tour-visual"><figure id="video" tabindex="-1"><div class="player"><video id="film" controls playsinline preload="none" src="/media/parent-story.mp4" aria-label="An Illuminate Montessori parent shares her experience" aria-describedby="video-desc"></video><button type="button" class="start" id="start-film" aria-label="Play the Illuminate Montessori parent story"><img width="512" height="288" alt="" loading="lazy" fetchpriority="low" decoding="async" data-later="/media/parent-story.webp"><svg aria-hidden="true" viewBox="0 0 60 60"><circle fill="#fffefa" cx="30" cy="30" r="29"/><path d="M24 17L44 30L24 43Z" fill="#146c64"/></svg></button></div><figcaption>One parent’s story · 28 seconds<small id="video-desc">An Illuminate Montessori parent shares how she knows her child feels at home at school.</small></figcaption></figure><div class="host"><img width="170" height="163" alt="Nicole Maamari" class="" loading="lazy" fetchpriority="low" decoding="async" data-later="/pages/reston/nicole.webp"/><div><h3>Nicole Maamari</h3><strong>Head of School, Reston</strong><p>Nicole first explored Montessori for her own children and later trained in infant and toddler education.</p></div></div></div>
+<div class="tour-visual"><figure id="video" tabindex="-1"><div class="player"><video id="film" controls playsinline preload="none" src="/media/parent-story.mp4" aria-label="An Illuminate Montessori parent shares her experience" aria-describedby="video-desc"></video><button type="button" class="start" id="start-film" aria-label="Play the Illuminate Montessori parent story"><img width="512" height="288" alt="" loading="lazy" fetchpriority="low" decoding="async" data-later="/media/parent-story.webp"><svg aria-hidden="true" viewBox="0 0 60 60"><circle fill="#fffefa" cx="30" cy="30" r="29"/><path d="M24 17L44 30L24 43Z" fill="#146c64"/></svg></button></div><figcaption>One parent’s story · 28 seconds<small id="video-desc">An Illuminate Montessori parent shares how she knows her child feels at home at school.</small></figcaption></figure></div>
 <div class="visit-copy"><div class="kicker">Your Reston visit</div>
 <h2>What happens on your tour?</h2>
 <ol class="steps">
-<li><h3>Meet the Head of School</h3><p>Tell Nicole Maamari about your child, what they enjoy and any worries you have about starting school.</p></li>
+<li><h3>Meet the Head of School</h3><p>Tell Kim Palacios what your child enjoys and share any questions you have about starting school.</p></li>
 <li><h3>See the classroom in session</h3><p>Watch how teachers give individual lessons and how children work together. Ask what your child’s first morning might look like.</p></li>
 <li><h3>Get your tuition sheet</h3><p>Bring your preferred start date and pickup time. We’ll check openings and share a rate sheet for your child’s program and schedule.</p></li>
 </ol><a aria-label="Schedule a Tour at Reston" class="cta visit-btn" data-tour="visit-btn" href="#booking">Schedule a Tour<svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a><div class="duration"><svg aria-hidden="true" class="ic"><use href="#time"></use></svg>Weekdays by appointment · About 45 minutes</div><p class="ask-first">Have a question first? <a href="#contact">Ask the Reston team</a></p>
 </div>
 <div class="after"><h3>What if we’d like to enroll?</h3><p>A tour is a chance to look around. If you decide to enroll, we’ll confirm the classroom, schedule and start date, then walk you through registration and the deposit to hold your child’s place.</p></div>
 </div></section>
+<section class="reston-head" id="head-of-school" aria-labelledby="head-name">
+<div class="wrap head-inner">
+ <img src="/pages/reston/kim-palacios.webp" width="1179" height="1750" alt="Kim Palacios, Head of School at Illuminate Montessori at Reston" loading="lazy" fetchpriority="low" decoding="async">
+ <div class="head-heading">
+  <div class="kicker">Head of School, Reston</div>
+  <h2 id="head-name">Kim Palacios</h2>
+ </div>
+ <div class="head-bio">
+  <p>Ms. Kim is passionate about Montessori education and creating a warm, nurturing environment where children, families, and educators feel supported and valued.</p>
+  <p>With over nine years of experience in early childhood education, Ms. Kim has served in various roles, including Extended Day Coordinator, Lead Toddler Guide, Assistant Head of School, and now Head of School at Illuminate Montessori at Reston. She holds a MACTE-accredited Montessori Infant and Toddler diploma and has had the opportunity to mentor educators and support Montessori classrooms across the East Coast.</p>
+  <p>As a bilingual educator, Ms. Kim values cultural diversity, meaningful connections, and strong partnerships between families and educators. She believes every child deserves an environment that fosters independence, confidence, curiosity, and a lifelong love of learning.</p>
+  <p>Having spent several years working directly with children, Ms. Kim brings a classroom-centered perspective to her leadership. She is dedicated to supporting her teachers, building lasting relationships with families, and cultivating a school community where every child feels safe, respected, and empowered to reach their fullest potential.</p>
+ </div>
+</div>
+</section>
 <section id="booking" aria-labelledby="booking-title"><div class="wrap">
 <div class="booking-copy"><div class="kicker">Reston campus</div><h2 id="booking-title">Schedule a tour</h2>
 <p>Choose a weekday and time for your 45-minute visit. All times are Eastern.</p>
