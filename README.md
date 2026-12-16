@@ -1,4 +1,4 @@
-# Illuminate Montessori at Reston
+# Illuminate Montessori campus pages
 
 Netlify publishes the static `site` directory from this repository. Leave the build command blank. A request for `/` redirects to `/pages/reston/`.
 
@@ -11,6 +11,20 @@ Netlify publishes the static `site` directory from this repository. Leave the bu
 | Tour confirmation | `/thank-you/tour/` |
 | Privacy | `/privacy/` |
 | Terms | `/terms/` |
+
+## Chantilly and Montclair
+
+| Landing page | Netlify form | Contact event | Confirmed tour event |
+| --- | --- | --- | --- |
+| `/pages/chantilly/` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
+| `/pages/montclair/` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
+
+Add `#booking` or `#contact` to the landing URL for a specific section. Each of these two pages has its own `thank-you/contact/`, `thank-you/tour/`, `privacy/` and `terms/` paths under the campus URL. The existing Reston paths stay the same. Shared logo and font files are served from the existing Reston directory.
+
+- Review the published details against the [Chantilly](https://illuminatemontessori.com/chantilly/) and [Montclair](https://illuminatemontessori.com/montclair/) campus pages when updating tuition, hours or programs.
+- Confirm the terms of the Montclair-only $200 offer with admissions before launching ads. The $50 registration fee is separate. Hide any Google aggregate below 4.2. The displayed values are snapshots, so check the listings again before launch.
+- Photos and video covers are stored locally. The video players stream original school media on demand. Three general Illuminate videos are shared. Chantilly also includes one classroom video and four older Google-hosted videos which appear only when the browser can load their metadata. Confirm paid-use permissions and playback before launch.
+- Verify the two campus forms and route each form’s notifications to its own campus. Verify both booking calendars and success redirects before starting traffic.
 
 ## Before sending traffic
 
