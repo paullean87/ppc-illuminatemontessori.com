@@ -8,6 +8,91 @@
     X-Content-Type-Options = "nosniff"
 
 [[redirects]]
-  from = "/"
-  to = "/pages/reston/"
-  status = 302
+  from = "/pages/reston/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/montessori-preschool/reston-va/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/preschool-reston-va"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you/tour/"
+  to = "/thank-you-scheduled"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you/contact/"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/chantilly/"
+  to = "/preschool-chantilly-va"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/montessori-preschool/chantilly-va/"
+  to = "/preschool-chantilly-va"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/chantilly/thank-you/"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/chantilly/thank-you/tour/"
+  to = "/thank-you-scheduled"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/chantilly/thank-you/contact/"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/montclair/"
+  to = "/preschool-montclair-va"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/montessori-preschool/montclair-va/"
+  to = "/preschool-montclair-va"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/montclair/thank-you/"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/montclair/thank-you/tour/"
+  to = "/thank-you-scheduled"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pages/montclair/thank-you/contact/"
+  to = "/thank-you"
+  status = 301
+  force = true
