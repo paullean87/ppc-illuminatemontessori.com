@@ -4,25 +4,70 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Thank you for your question | Illuminate Montessori</title><style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Thank you for reaching out | Illuminate Montessori</title><style>
 @font-face{font-family:Cormorant;src:url('/pages/reston/serif.woff2') format('woff2');font-weight:600;font-display:swap}
 @font-face{font-family:Inter;src:url('/pages/reston/body.woff2') format('woff2');font-display:swap}
-*{box-sizing:border-box}body{background:#faf5eb;color:#193f40;margin:0;text-align:center;font:17px/1.6 Inter,Arial,sans-serif;min-height:100svh;display:grid;align-items:center}
-main{max-width:670px;padding:40px 20px;margin:auto}img{width:185px;max-width:65%;height:auto}h1{font:600 clamp(38px,5vw,56px)/1.06 Cormorant,Georgia,serif;letter-spacing:-.035em;margin:18px auto}small{display:block;text-transform:uppercase;letter-spacing:.12em;font-weight:bold;color:#165f58;margin:32px 0 10px}p{margin:16px auto;max-width:490px;text-wrap:pretty}
-address{font-size:16px;font-style:normal;background:#e3f3ed;padding:20px;border-radius:16px;margin:25px auto;max-width:450px}a{color:#115e58;font-weight:600}#back{display:inline-block;border-radius:50px;padding:14px 26px;background:#166c65;color:white;text-decoration:none;font-size:16px}
-a:focus-visible{outline:3px solid #d69a22;outline-offset:4px}
-address a{display:inline-flex;align-items:center;min-height:44px}
+
+*{box-sizing:border-box}
 [hidden]{display:none!important}
+body{background:#faf5eb;color:#193f40;margin:0;text-align:center;font:16px/1.55 Inter,Arial,sans-serif}
+main{max-width:860px;padding:clamp(26px,5vh,58px) 20px;margin:auto}
+body[data-kind=question]{min-height:100svh;display:grid;align-items:center}
+img{width:182px;max-width:65%;height:auto}
+h1,h2{font:600 clamp(38px,5vw,56px)/1.07 Cormorant,Georgia,serif;letter-spacing:-.035em;text-wrap:balance}
+h1{margin:14px 0}
+h2{margin:0 auto 18px;font-size:clamp(29px,4vw,38px)}
+.status{display:flex;justify-content:center;align-items:center;gap:9px;color:#16665b;margin:26px auto 0;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.11em}
+.status svg{width:24px;height:24px;flex:none}
+p{margin:12px auto;max-width:540px;text-wrap:pretty}
+#copy{font-size:17px;max-width:520px}
+address{font-style:normal;font-size:15px;margin:18px auto 0}
+#time{font-weight:600;color:#105e54;font-size:17px;margin:0 auto 6px;text-wrap:balance}
+#school,#street{display:block}
+.panel{margin:24px auto 0;border:1px solid #e0e4d9;background:#fffefa;padding:clamp(20px,3vw,30px);border-radius:22px;max-width:770px}
+.panel h2+p{margin:-6px auto 0}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;margin:0;text-align:left;counter-reset:step}
+li{counter-increment:step}
+li::before{content:counter(step);display:grid;place-items:center;background:#e0f1e9;color:#105e54;border-radius:50%;width:32px;height:32px;font-weight:600}
+h3{font-size:17px;line-height:1.35;margin:12px 0 6px;text-wrap:balance}
+li p{font-size:15px;margin:0;color:#3a5553}
+a{color:#115e58;font-weight:600;text-underline-offset:4px}
+#phone{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px}
+#phone svg{width:18px;height:18px;flex:none}
+#back{display:inline-flex;align-items:center;justify-content:center;padding:13px 23px;min-height:48px;margin:20px auto 0;border-radius:40px;background:#166c65;color:#fff;text-decoration:none;font-weight:600}
+#back:hover{background:#10554f}
+a:focus-visible{outline:3px solid #d69a22;outline-offset:4px}
+.questions{margin:16px auto 0;text-wrap:balance}
+.questions span{display:inline-block}
+[data-kind=question] .panel{max-width:560px}
+[data-kind=question] address{font-size:14px;color:#42625f}
+[data-kind=tour] #back{background:transparent;color:#115e58;text-decoration:underline;padding:4px 10px;margin:0 auto;font-size:15px}
+@media(max-width:720px){
+ main{padding-inline:16px}
+ .panel{max-width:540px}
+ ol{grid-template-columns:1fr;gap:18px}
+ li{display:grid;grid-template-columns:30px 1fr;gap:5px 11px}
+ li::before{grid-row:span 2;width:30px;height:30px}
+ h3{margin:3px 0 0;font-size:16px}
+ li p{grid-column:2}
+ .questions span{display:block}
+ .status{margin-top:20px}
+ #copy{font-size:16px}
+}
 </style></head>
 <body data-kind="question">
 <main>
  <img src="/pages/reston/logo.webp" width="560" height="154" alt="Illuminate Montessori">
- <small id="campus" hidden></small>
- <h1 id="title">Thank you for your question</h1>
- <p id="copy">Our team will reply by email.</p>
- <p id="time" hidden></p>
- <address hidden><strong id="school"></strong><br><span id="street"></span><br><a id="phone"></a></address>
- <a id="back" href="https://illuminatemontessori.com/">Visit Illuminate Montessori</a>
+ <div class="status"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#166c65"/><path d="m6.7 12.3 3.4 3.3 7.3-7.4" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="campus">Message received</span></div>
+ <h1 id="title">Thank you for reaching out</h1>
+ <p id="copy">A member of our team will get back to you by email or call you if you shared a phone number.</p>
+ <p class="questions"><span>Have another question?</span> <a id="phone" href="tel:571-349-2340"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3H3a1 1 0 0 0-1 1 19 19 0 0 0 18 18 1 1 0 0 0 1-1v-4l-5-2-2 2a16 16 0 0 1-7-7l2-2-2-5Z"/></svg>Call 571-349-2340</a></p>
+ <section class="panel" id="tour-invite" hidden>
+  <h2>Would you like to see the classroom?</h2>
+  <p>On a tour, you can see the children at work and talk through your questions with the Head of School.</p>
+  <a id="back" href="https://illuminatemontessori.com/">Visit Illuminate Montessori</a>
+ </section>
+ <address hidden><div id="time" hidden></div><strong id="school"></strong><span id="street"></span></address>
 </main>
 <script src="/confirmation.js"></script>
 <script type="text/javascript" src="//cdn.callrail.com/companies/495952589/f514df91d874b340b8f9/12/swap.js"></script></body></html>
