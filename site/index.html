@@ -206,14 +206,8 @@
 }
 </style><style>
 .hero .copy .lesson-summary{font-weight:600;font-family:Inter,Arial,sans-serif;font-size:clamp(16px,1.35vw,20px);letter-spacing:-.02em;line-height:1.4;color:var(--deep);margin:0 0 9px;text-wrap:balance}
-#photos .campus-grid{grid-template:repeat(2,auto)/repeat(2,minmax(0,1fr));gap:14px}
-#photos .campus-grid .zoom{grid-area:auto;aspect-ratio:1.7;width:100%;height:auto}
-#photos .campus-grid .zoom img{object-position:50% 50%}
-#photos .campus-grid .zoom:nth-child(3) img{object-position:50% 44%}
 @media(max-width:760px){
  .hero .copy .lesson-summary{font-size:clamp(15px,4.05vw,18px);margin-bottom:7px}
- #photos .campus-grid{gap:8px}
- #photos .campus-grid .zoom{aspect-ratio:1.12;border-radius:13px}
 }
 
 html:not(.waiver-active) .reston-offer,html.waiver-active .bill .standard-fees{display:none}
@@ -236,7 +230,18 @@ html:not(.waiver-active) .reston-offer,html.waiver-active .bill .standard-fees{d
   window.addEventListener('pageshow', checkWaiver);
   document.addEventListener('visibilitychange', checkWaiver);
 })();
-</script></head>
+</script><style>
+@media(min-width:761px){
+ #photos .campus-grid .zoom:nth-child(5),#photos .campus-grid .zoom:nth-child(9){grid-column:span 2}
+}
+#photos .campus-grid .zoom:nth-child(2) img{object-position:50% 22%}
+#photos .campus-grid .zoom:nth-child(5) img{object-position:50% 59%}
+#photos .campus-grid .zoom:nth-child(6) img{object-position:50% 20%}
+#photos .campus-grid .zoom:nth-child(7) img{object-position:50% 38%}
+#photos .campus-grid .zoom:nth-child(8) img{object-position:50% 16%}
+#photos .campus-grid .zoom:nth-child(9) img{object-position:50% 66%}
+</style>
+</head>
 <body data-campus="reston">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="phone" viewBox="0 0 24 24"><path d="M5.2 3h2.5c.6 0 1 .4 1.2 1l1 4.1c.1.6-.1 1-.5 1.4l-2 1.3a16 16 0 0 0 5.8 5.8l1.4-2a1.4 1.4 0 0 1 1.4-.5l4 1c.6.2 1 .7 1 1.3v2.5c0 1.3-1.1 2.3-2.4 2.2A17.8 17.8 0 0 1 3 5.4C2.9 4.1 3.9 3 5.2 3Z"></path></symbol>
@@ -304,11 +309,16 @@ html:not(.waiver-active) .reston-offer,html.waiver-active .bill .standard-fees{d
 <div class="kicker">Parent reviews</div><h2>What Reston parents say</h2><div aria-label="Four parent reviews" class="rail" role="region"><div class="window" tabindex="0" aria-label="Parent reviews. Select to pause or resume. Use arrow keys to browse."><div class="voices-list"><article><span class="stars" role="img" aria-label="Five-star review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg></span><h3>“It feels really good to drop off my kids”</h3><p>Hannah’s children were in Spanish immersion. She appreciated how teachers treated them and how often the school kept her informed.</p><small>Hannah R. · LocalityBiz</small></article><article><span class="quote-mark" aria-hidden="true"><svg viewBox="0 0 32 23"><path d="M14 0C5 2 0 8 0 16a6.5 6.5 0 1 0 8-6c.4-3 3-6 6-7zm17 0C22 2 17 8 17 16a6.5 6.5 0 1 0 8-6c.4-3 3-6 6-7z"/></svg></span><h3>“I completely trust the team”</h3><p>With one child in the toddler room and another on the way, this parent valued how long many teachers had been at the school.</p><small>N. Ghanem · Google</small></article><article><span class="stars" role="img" aria-label="Five-star review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg></span><h3>“This place is like a family”</h3><p>Both children started at 18 months. Vineet especially liked the way the classroom helped them learn to do more on their own.</p><small>Vineet B. · Google</small></article><article><span class="stars" role="img" aria-label="Five-star review"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.4l3.3 6.7 7.4 1.1-5.35 5.2 1.26 7.35L12 18.3l-6.61 3.45 1.26-7.35L1.3 9.2l7.4-1.1z"/></svg></span><h3>“better equipped to handle change”</h3><p>Montessori was new to Arati’s family. She noticed her younger children becoming more independent and enjoying time playing on their own.</p><small>Arati M. · Google</small></article></div></div></div>
 <p class="disclosure">Excerpts and summaries from parent reviews.</p>
 </section>
-<section id="photos" class="album"><div class="wrap"><div class="album-title"><div><div class="kicker">Campus photos</div><h2>Inside and outside our Reston campus</h2></div></div><div class="campus-grid">
+<section id="photos" class="album"><div class="wrap"><div class="album-title"><div><div class="kicker">Reston campus photos</div><h2>Take a look around the classroom</h2></div></div><div class="campus-grid">
 <button type="button" class="zoom" aria-label="Enlarge photo. The white front entrance at Illuminate Montessori at Reston"><img width="1024" height="768" loading="lazy" fetchpriority="low" decoding="async" alt="The white front entrance at Illuminate Montessori at Reston" data-later="/pages/reston/entrance.webp"></button>
+<button type="button" class="zoom" aria-label="Enlarge photo. Preparing a banana for a snack"><img width="401" height="535" loading="lazy" fetchpriority="low" decoding="async" alt="Preparing a banana for a snack" data-later="/pages/reston/banana.webp"></button>
 <button type="button" class="zoom" aria-label="Enlarge photo. Low shelves, small tables and rugs in a Reston classroom"><img width="960" height="540" loading="lazy" fetchpriority="low" decoding="async" alt="Low shelves, small tables and rugs in a Reston classroom" data-later="/pages/reston/childrens-house.webp"></button>
 <button type="button" class="zoom" aria-label="Enlarge photo. Classroom tables and activity shelves by the windows at Reston"><img width="1095" height="1460" loading="lazy" fetchpriority="low" decoding="async" alt="Classroom tables and activity shelves by the windows at Reston" data-later="/pages/reston/reston-classroom.webp"></button>
 <button type="button" class="zoom" aria-label="Enlarge photo. The Reston playground with wooden climbing structures beside the trees"><img width="1024" height="683" loading="lazy" fetchpriority="low" decoding="async" alt="The Reston playground with wooden climbing structures beside the trees" data-later="/pages/reston/woodland-playground.webp"></button>
+<button type="button" class="zoom" aria-label="Enlarge photo. Watering a classroom plant"><img width="429" height="535" loading="lazy" fetchpriority="low" decoding="async" alt="Watering a classroom plant" data-later="/pages/reston/plant.webp"></button>
+<button type="button" class="zoom" aria-label="Enlarge photo. Children digging in the sand beside the slides"><img width="795" height="1060" loading="lazy" fetchpriority="low" decoding="async" alt="Children digging in the sand beside the slides" data-later="/pages/reston/reston-playground.webp"></button>
+<button type="button" class="zoom" aria-label="Enlarge photo. A child pouring freshly squeezed orange juice"><img width="604" height="685" loading="lazy" fetchpriority="low" decoding="async" alt="A child pouring freshly squeezed orange juice" data-later="/pages/reston/reston-juice.webp"></button>
+<button type="button" class="zoom" aria-label="Enlarge photo. Snack preparation tables in a Reston classroom"><img width="535" height="301" loading="lazy" fetchpriority="low" decoding="async" alt="Snack preparation tables in a Reston classroom" data-later="/pages/reston/classroom-tables.webp"></button>
 </div><div id="films"><h3>What does a Montessori lesson look like?</h3><p>See how teachers at Illuminate Montessori help children learn through everyday activities.</p><div class="films"><figure><video controls playsinline preload="none" aria-label="A one-on-one lesson with animal figures · 18 seconds" data-poster="/media/animal-lesson.webp" src="/media/animal-lesson.mp4"></video><figcaption>A one-on-one lesson with animal figures · 18 seconds</figcaption></figure><figure><video controls playsinline preload="none" aria-label="Learning to wash hands independently · 28 seconds" data-poster="/media/washing-hands.webp" src="/media/washing-hands.mp4"></video><figcaption>Learning to wash hands independently · 28 seconds</figcaption></figure></div></div><div class="album-end"><a aria-label="Schedule a Tour at Reston" class="cta" data-tour="gallery" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div></section>
 <section class="learning" id="classrooms"><div class="wrap">
 <div class="kicker">Our early childhood program</div>

@@ -46,8 +46,8 @@ The new Chantilly images come from the same campus media collection, [pouring wa
 
 ## Campus photos
 
-Use two outdoor and two indoor photos in each hero rotation and campus gallery. Keep the classroom activity and staff photos specific to their respective schools. The videos labeled as schoolwide are shared.
+Keep each hero rotation at two outdoor and two indoor photos. In the gallery, show three outdoor views, three classroom or lesson material photos and three child activity photos. Count each once by its main subject. Keep the classroom activity and staff photos specific to their respective schools. The videos labeled as schoolwide are shared.
 
-- [Reston on Google Maps](https://maps.app.goo.gl/HzHEPoZkEa92k4N46) provided the front entrance, the classroom with blue rugs and the wooded playground.
-- [Chantilly on Google Maps](https://maps.app.goo.gl/LhLQCGsSGz42CHfk9) shows the brick building and the light wood classroom. The snowy entrance is from the [school’s Chantilly page](https://illuminatemontessori.com/chantilly/).
-- [Montclair on Google Maps](https://maps.app.goo.gl/2GnfazMhTX489nLLA) provided the view of both playground towers and the size comparison activity. The wider playground view is from [Montclair’s own page](https://illuminatemontessori.com/montclair/).
+- [Reston on Google Maps](https://maps.app.goo.gl/HzHEPoZkEa92k4N46) provided the front entrance, the classroom with blue rugs and the wooded playground. The sand play image appears on the [Reston page](https://illuminatemontessori.com/reston/) and on the school’s Chantilly page. It appears only in the Reston gallery here. Confirm the location with the school.
+- [Chantilly on Google Maps](https://maps.app.goo.gl/LhLQCGsSGz42CHfk9) shows the brick building and the light wood classroom. The button frame is a still from Chantilly’s own classroom video. The snowy entrance is from the [school’s Chantilly page](https://illuminatemontessori.com/chantilly/).
+- [Montclair on Google Maps](https://maps.app.goo.gl/2GnfazMhTX489nLLA) provided the front walk, the view of both playground towers and the size comparison activity. Keep the focus on the steps and doors below the old sign in both gallery views. The wider playground view is from [Montclair’s own page](https://illuminatemontessori.com/montclair/).
