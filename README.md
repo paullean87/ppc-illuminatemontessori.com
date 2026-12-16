@@ -21,6 +21,7 @@ Contact forms use `/thank-you` and confirmed tours use `/thank-you-scheduled`. T
 Review stars describe individual ratings. A gold quotation mark indicates an excerpt without a confirmed rating. Retain the distinction when updating cards.
 
 - Review the published details against the [Chantilly](https://illuminatemontessori.com/chantilly/) and [Montclair](https://illuminatemontessori.com/montclair/) campus pages when updating tuition, hours or programs.
+- Reston only. Waive the $200 application fee for registrations through December 31, 2026. The $325 enrollment fee still applies. The hero and tuition offers expire at midnight Eastern time on January 1, 2027.
 - Montclair only. Waive the $200 registration fee for registrations through January 31, 2027. Both placements expire at midnight Eastern time on February 1. This offer applies to registration only.
 - Show aggregate scores only at 4.2 or above. Recheck the campus listings before launch. The excerpts are drawn from individual parent reviews.
 - The four MP4 files and covers are optimized copies from the school's [media library](https://illuminatemontessori.com/wp-json/wp/v2/media?media_type=video&per_page=100). Three are schoolwide. Only the fourth is attached to the Chantilly page. Confirm permission for paid traffic.
@@ -38,7 +39,15 @@ The new Chantilly images come from the same campus media collection, [pouring wa
 
 ## Before sending traffic
 
-- Confirm the privacy and terms drafts with the school. Reston has no promotional discount.
+- Confirm the privacy and terms drafts with the school. Keep campus offers separate.
 - Enable Netlify form detection, deploy, verify `reston-inquiry` and its field list, configure notifications, then verify delivery with a test inquiry. The page checks for Netlify processing before it accepts a submission.
 - Check the Illumine calendar with an authorized test booking. The page accepts a successful tour event only from the embedded frame with the expected origin, campus, calendar and event ID. Illumine shows dates and times side by side above 900px of iframe width and stacks them on narrower screens. Desktop uses the standard 752px frame, with the parent origin sent via the iframe referrer. Keep the strict-origin-when-cross-origin policy for confirmation messages. Mobile uses Illumine autosizing. Verify both steps and Back on a phone and desktop.
 - Verify consent and measurement setup. The contact and tour success events are `reston_question_sent` and `reston_tour_confirmed`. Choose one measurement method per conversion to prevent double counting. Direct visits to confirmation URLs do not emit these events.
+
+## Campus photos
+
+Use two outdoor and two indoor photos in each hero rotation and campus gallery. Keep the classroom activity and staff photos specific to their respective schools. The videos labeled as schoolwide are shared.
+
+- [Reston on Google Maps](https://maps.app.goo.gl/HzHEPoZkEa92k4N46) provided the front entrance, the classroom with blue rugs and the wooded playground.
+- [Chantilly on Google Maps](https://maps.app.goo.gl/LhLQCGsSGz42CHfk9) shows the brick building and the light wood classroom. The snowy entrance is from the [school’s Chantilly page](https://illuminatemontessori.com/chantilly/).
+- [Montclair on Google Maps](https://maps.app.goo.gl/2GnfazMhTX489nLLA) provided the view of both playground towers and the size comparison activity. The wider playground view is from [Montclair’s own page](https://illuminatemontessori.com/montclair/).
