@@ -3,21 +3,18 @@
   "reston": {
     "name": "Reston",
     "path": "/",
-    "phone": "703-404-9733",
     "address": "11579 Cedar Chase Rd, Herndon, VA 20170",
     "visit": "We look forward to meeting you. Allow about 45 minutes for your visit. You can park in the family lot."
   },
   "chantilly": {
     "name": "Chantilly",
     "path": "/preschool-chantilly-va",
-    "phone": "571-676-5809",
     "address": "4550 Walney Road, Chantilly, VA 20151",
     "visit": "We look forward to meeting you. Allow 45–60 minutes for your visit. You can park on site."
   },
   "montclair": {
     "name": "Montclair",
     "path": "/preschool-montclair-va",
-    "phone": "703-546-1627",
     "address": "3551 Waterway Drive, Montclair, VA 22025",
     "visit": "We look forward to meeting you. Allow about 45 minutes for your visit. You can park on site."
   }
@@ -33,7 +30,8 @@
  const age = Date.now() - data?.at;
  if (data?.kind !== kind || !(age >= 0 && age < 1800000) ||
      !Object.prototype.hasOwnProperty.call(campuses, data.campus)) return;
- const { name, path, phone, address, visit } = campuses[data.campus];
+ const phone = '571-349-2340';
+ const { name, path, address, visit } = campuses[data.campus];
  const el = id => document.getElementById(id);
  el('campus').textContent = name + ' campus';
  el('campus').hidden = false;

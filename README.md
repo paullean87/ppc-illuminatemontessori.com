@@ -8,7 +8,13 @@ Netlify publishes the static `site` directory with no build command. Reston is s
 | Chantilly | `/preschool-chantilly-va` | `chantilly-inquiry` | `chantilly_question_sent` | `chantilly_tour_confirmed` |
 | Montclair | `/preschool-montclair-va` | `montclair-inquiry` | `montclair_question_sent` | `montclair_tour_confirmed` |
 
-Append `#booking` or `#contact` to reach a section. The original landing and confirmation URLs redirect permanently. Keep the existing directories for assets, privacy and terms. PPC pages remain noindex.
+Use `?lp=Montessori+Preschool+in+Reston#booking` to change only the opening phrase of the headline and link to the calendar. The default is “A Montessori Preschool”. Literal hyphens, underscores and plus signs separate words. Encode hyphens as `%2D` to keep them. Hidden fields `lp` and `h1_shown` capture the displayed phrase and full headline separately from the advertising keyword.
+
+Every campus supports `#reviews`, `#photos`, `#films`, `#classrooms`, `#families`, `#tuition`, `#tour` (visit details), `#booking` (calendar), `#directions` and `#contact`. Put the section fragment after all query parameters.
+
+All eleven HTML pages include GTM-PQQZ7ZDS and the supplied CallRail swap script once. The base phone number is 571-349-2340 across campuses. Check routing and visitor number replacement in CallRail, including the phone links on mobile. Avoid adding a second copy of the swap script in GTM.
+
+ The original landing and confirmation URLs redirect permanently. Keep the existing directories for assets, privacy and terms. PPC pages remain noindex.
 
 Contact forms use `/thank-you` and confirmed tours use `/thank-you-scheduled`. The matching confirmation can show campus details and the tour time for 30 minutes in the same tab. No names or contact information are saved for this. Use the success events above for conversion measurement. For page path reporting, match each path exactly because both begin with `/thank-you`.
 
