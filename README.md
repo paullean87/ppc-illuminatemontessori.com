@@ -15,7 +15,7 @@ Contact forms use `/thank-you` and confirmed tours use `/thank-you-scheduled`. T
 Review stars describe individual ratings. A gold quotation mark indicates an excerpt without a confirmed rating. Retain the distinction when updating cards.
 
 - Review the published details against the [Chantilly](https://illuminatemontessori.com/chantilly/) and [Montclair](https://illuminatemontessori.com/montclair/) campus pages when updating tuition, hours or programs.
-- Confirm the Montclair registration fee waiver with admissions before publishing. The draft uses the $200 value from the campaign brief. The public FAQ still says $50. Do not advertise a general tuition discount.
+- Montclair only. Waive the $200 registration fee for registrations through January 31, 2027. Both placements expire at midnight Eastern time on February 1. This offer applies to registration only.
 - Show aggregate scores only at 4.2 or above. Recheck the campus listings before launch. The excerpts are drawn from individual parent reviews.
 - The four MP4 files and covers are optimized copies from the school's [media library](https://illuminatemontessori.com/wp-json/wp/v2/media?media_type=video&per_page=100). Three are schoolwide. Only the fourth is attached to the Chantilly page. Confirm permission for paid traffic.
 

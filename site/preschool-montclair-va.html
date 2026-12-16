@@ -157,7 +157,25 @@
  .hero .score.savings{font-size:14px;padding:8px 10px}
  .hero .score.savings span{font-size:13px}
 }
-</style></head>
+html:not(.waiver-active) .score.savings,html:not(.waiver-active) .bill .discount{display:none}
+.hero .score.savings{flex-direction:column;align-items:flex-start;gap:2px}
+@media(max-width:880px){.hero .score.savings{align-items:center}}
+</style>
+<script>
+(() => {
+  const deadline = Date.parse('2027-02-01T00:00:00-05:00');
+  let timer;
+  function checkWaiver() {
+    clearTimeout(timer);
+    const remaining = deadline - Date.now();
+    document.documentElement.classList.toggle('waiver-active', remaining > 0);
+    if (remaining > 0) timer = setTimeout(checkWaiver, Math.min(remaining, 86400000));
+  }
+  checkWaiver();
+  window.addEventListener('pageshow', checkWaiver);
+  document.addEventListener('visibilitychange', checkWaiver);
+})();
+</script></head>
 <body data-campus="montclair">
 <svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg">
 <symbol id="phone" viewBox="0 0 24 24"><path d="M5.2 3h2.5c.6 0 1 .4 1.2 1l1 4.1c.1.6-.1 1-.5 1.4l-2 1.3a16 16 0 0 0 5.8 5.8l1.4-2a1.4 1.4 0 0 1 1.4-.5l4 1c.6.2 1 .7 1 1.3v2.5c0 1.3-1.1 2.3-2.4 2.2A17.8 17.8 0 0 1 3 5.4C2.9 4.1 3.9 3 5.2 3Z"></path></symbol>
@@ -181,7 +199,7 @@
 <main>
 <section class="hero">
 <div class="wrap split">
-<div class="copy"><a href="#tuition" class="score savings">Registration fee waived <span>($200 value)</span></a>
+<div class="copy"><a href="#tuition" class="score savings">$200 registration fee waived <span>Register by January 31, 2027</span></a>
 <a class="location" href="#directions"><b><svg aria-hidden="true" class="ic"><use href="#pin"></use></svg> Montclair Campus</b><span class="street">3551 Waterway Drive, Montclair, VA</span></a>
 <h1><span id="kw">A Montessori Preschool</span> <em>Where Teachers Know <span>Your Child<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 270 20"><path d="M2 15Q97 -8 235 6Q274 10 265 13Q119 5 3 19Z" fill="#e6c25d"></path><path d="M35 17Q127 3 235 15" fill="none" stroke="#e6c25d" stroke-width="1.5"></path></svg></span></em></h1><h2 class="ratio">One Teacher For Every 10 Children Ages 3–6</h2>
 <p>With full-day care from <strong>7&nbsp;AM&nbsp;to&nbsp;6&nbsp;PM</strong>, you can head to work knowing your child gets personal attention. Photos and updates in the parent app show you how your child is settling in and what they’re learning.</p>
@@ -227,7 +245,7 @@
 <div class="record" id="license"><div><b>Virginia child care license #<span id="license-number">1110253</span></b></div></div>
 </div></section><section class="wrap pricing" id="tuition">
 <div class="kicker">For Montclair families</div><h2>Tuition and schedules</h2>
-<div class="costs"><div class="bill"><h3>$1,195–$2,095 <span>per month</span></h3><p>That’s the range across all Montclair programs. Tell us your child’s age, the days you need and your pickup time. We’ll give you the rate for that schedule.</p><p class="discount"><b>We’ll waive your registration fee.</b><br>You save $200 when you enroll at Montclair.</p><div class="regular-cta"><a aria-label="Schedule a Tour at Montclair" class="cta" data-tour="tuition" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div>
+<div class="costs"><div class="bill"><h3>$1,195–$2,095 <span>per month</span></h3><p>That’s the range across all Montclair programs. Tell us your child’s age, the days you need and your pickup time. We’ll give you the rate for that schedule.</p><p class="discount"><b>Register by January 31, 2027,</b> and we’ll waive the $200 registration fee at Montclair.</p><div class="regular-cta"><a aria-label="Schedule a Tour at Montclair" class="cta" data-tour="tuition" href="#booking">Schedule a Tour <svg aria-hidden="true" class="ic"><use href="#arr"></use></svg></a></div></div>
 <div class="hours"><h3>Which hours fit your family?</h3><p>Choose a half day, school day or extended day. We’re open year-round on weekdays, except for holidays.</p><dl><div><dt>Preschool</dt><dd>5 weekdays</dd></div><div><dt>Infant &amp; toddler</dt><dd>3 or 5 weekdays</dd></div><div><dt>Campus hours</dt><dd>7 AM to 6 PM</dd></div></dl><p>Most families arrive between 8 and 8:45 AM and pick up between 4 and 5 PM. Ask which schedule covers your commute.</p><h3>What’s included?</h3><p>We provide supplies and morning and afternoon snacks. You can pack lunch or pay for catered lunches.</p></div></div>
 <div class="answers"><div><h3>Can we start midyear?</h3><p>Yes, when there’s a place in your child’s classroom. Tell us your preferred start month so we can check openings.</p></div><div><h3>Can we use child care assistance?</h3><p>Montclair accepts military and Virginia child care subsidies. Ask what paperwork to bring for your program.</p></div><div><h3>Can we come three days a week?</h3><p>Three-day schedules are available for infants and toddlers. For preschool, we can help you compare pickup times for a five-day week.</p></div></div></section><section id="tour" class="visit"><div class="wrap visit-inner">
 <div class="tour-visual"><figure id="video" tabindex="-1"><div class="player"><video id="film" controls playsinline preload="none" src="/media/parent-story.mp4" aria-label="An Illuminate Montessori parent shares her experience" aria-describedby="video-desc"></video><button type="button" class="start" id="start-film" aria-label="Play the Illuminate Montessori parent story"><img width="512" height="288" alt="" loading="lazy" fetchpriority="low" decoding="async" data-later="/media/parent-story.webp"><svg aria-hidden="true" viewBox="0 0 60 60"><circle fill="#fffefa" cx="30" cy="30" r="29"/><path d="M24 17L44 30L24 43Z" fill="#146c64"/></svg></button></div><figcaption>One parent’s story · 28 seconds<small id="video-desc">An Illuminate Montessori parent shares how she knows her child feels at home at school.</small></figcaption></figure><div class="host"><img width="170" height="163" alt="Megan Handarova" class="" loading="lazy" fetchpriority="low" decoding="async" data-later="/pages/montclair/photo-5.webp"/><div><h3>Megan Handarova</h3><strong>Head of School, Montclair</strong><p>Megan leads the Montclair team. She can walk you through drop-off, classroom safety and how teachers keep you informed.</p></div></div></div>
