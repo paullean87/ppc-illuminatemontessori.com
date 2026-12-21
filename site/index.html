@@ -166,7 +166,6 @@
 #contact .intro .contact-tour{display:inline-flex;align-items:center;min-height:46px;border:1.5px solid var(--sea);border-radius:32px;text-decoration:none;gap:13px;padding:10px 20px;margin:19px 0 6px}
 #contact .contact-tour:hover{color:white;background:var(--sea)}
 #contact .contact-tour .ic{width:17px;height:17px}
-#ask label .optional{color:#4e605b;font-size:14px;font-weight:400}
 #contact .intro .call-us{margin-top:8px}
 @media(max-width:760px){
  #contact .intro{text-align:center}
@@ -391,7 +390,7 @@ html:not(.waiver-active) .reston-offer,html.waiver-active .bill .standard-fees{d
 <input type="hidden" name="gclid"><input type="hidden" name="gbraid"><input type="hidden" name="wbraid"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_term"><input type="hidden" name="utm_content"><input type="hidden" name="lp_variant"><input type="hidden" name="lim"><input type="hidden" name="lpm"><input type="hidden" name="campaignid"><input type="hidden" name="adgroupid"><input type="hidden" name="device"><input type="hidden" name="matchtype"><input type="hidden" name="network"><input type="hidden" name="creative"><input type="hidden" name="keyword"><input type="hidden" name="loc_interest_ms"><input type="hidden" name="loc_physical_ms"><input type="hidden" name="loc_interest"><input type="hidden" name="loc_physical"><input type="hidden" name="location"><input type="hidden" name="location_source"><input type="hidden" name="location_shown"><input type="hidden" name="landing_page_slug"><input type="hidden" name="page_name"><input type="hidden" name="primary_service"><input type="hidden" name="campaign_type"><input type="hidden" name="form_name"><input type="hidden" name="lp"><input type="hidden" name="h1_shown"><input type="hidden" name="geo_city"><input type="hidden" name="geo_source">
 <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
 <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-<label>Phone number <span class="optional">(optional)</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32"></label>
+<label>Phone number (required)<input required name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32"></label>
 <label>What would you like us to know?<textarea name="message" rows="3" aria-describedby="ask-note" maxlength="1800" required></textarea></label>
 <p class="disclaimer" id="ask-note">Please leave out personal details about your child.</p>
 
@@ -644,7 +643,7 @@ geoReady.then(()=>{
 });
 const submit=form.querySelector('button[type=submit]');
 const preview=form.hasAttribute('data-preview');
-for(const field of form.querySelectorAll('[required],input[type="tel"]')){
+for(const field of form.querySelectorAll('[required]')){
  field.addEventListener('input',()=>field.setCustomValidity(''));
 }
 form.addEventListener('submit',async e=>{
@@ -652,16 +651,16 @@ form.addEventListener('submit',async e=>{
  if(submit.disabled||leaving)return;
  message.textContent='';
  if(form.elements.namedItem('bot-field').value){message.textContent='We couldn’t send your question. Please check autofill or call '+schoolNumber()+'.';message.focus();return}
- for(const field of form.querySelectorAll('[required],input[type="tel"]')){
+ for(const field of form.querySelectorAll('[required]')){
   field.value=field.value.trim();
   let error='';
-  if(field.required&&!field.value)error='Please complete this field.';
+  if(field.required&&!field.value)error=field.type==='tel'?'Please enter your phone number.':'Please complete this field.';
   else if(field.type==='email'&&!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(field.value)){
    error='Enter your full email address, like name@example.com.';
   }else if(field.type==='tel'&&field.value){
    const number=field.value.replace(/[\s().-]/g,'').replace(/^\+?1/,'');
    if(!/^[2-9]\d{2}[2-9]\d{6}$/.test(number)||/^(?:[2-9]11|\d{3}[2-9]11|\d{3}55501\d{2}$|(\d)\1{9}$)/.test(number)){
-    error='Enter a 10-digit phone number with area code, or leave this field blank.';
+    error='Enter a 10-digit phone number including the area code.';
    }else{
     field.value=number.slice(0,3)+'-'+number.slice(3,6)+'-'+number.slice(6);
    }
