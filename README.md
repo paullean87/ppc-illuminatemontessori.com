@@ -12,7 +12,7 @@ Use `?lp=Montessori+Preschool+in+Reston#booking` to change only the opening phra
 
 Every campus supports `#reviews`, `#photos`, `#films`, `#classrooms`, `#families`, `#tuition`, `#tour` (visit details), `#booking` (calendar), `#directions` and `#contact`. Put the section fragment after all query parameters.
 
-All eleven HTML pages include GTM-PQQZ7ZDS and the supplied CallRail swap script once. The base phone number is 571-349-2340 across campuses. Check routing and visitor number replacement in CallRail, including the phone links on mobile. Avoid adding a second copy of the swap script in GTM.
+All eleven HTML pages load GTM-PQQZ7ZDS (Ads) and GTM-PW7GMR78 (Analytics) once each with a shared data layer and one initialization. Verify destinations and duplicate events in Tag Assistant before release. Each page includes the supplied CallRail swap script once. The base phone number is 571-349-2340 across campuses. Check routing and visitor number replacement in CallRail, including the phone links on mobile. Avoid adding a second copy of the swap script in GTM.
 
  The original landing and confirmation URLs redirect permanently. Keep the existing directories for assets, privacy and terms. PPC pages remain noindex.
 
